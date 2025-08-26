@@ -1,0 +1,18 @@
+=============== Funcionalidades Principais ===============
+• Gerenciamento de Livros  **OK**
+• Cadastro de novos livros com informações completas   **OK**
+• Listagem de livros com filtros e ordenação **OK**
+• Edição e remoção de livros existentes  **OK**
+• Visualização detalhada de cada livro  **OK**
+
+• Sistema de Empréstimos
+• Registro de empréstimos com data e usuário  **OK**  //falta mostrar o usuario!
+• Controle de disponibilidade dos livros   **OK**
+• Histórico de empréstimos por livro
+• Notificações de prazos de devolução   **OK**
+• Interface Interativa   **OK**
+
+• Dashboard com estatísticas em tempo real  **OK**
+• Componentes de carregamento com animações   **OK**
+• Formulários com validação em tempo real  **OK**
+• Notificações de sucesso e erro   **OK**

@@ -1,0 +1,152 @@
+final List<Livro> livros = [
+    Livro(
+      id: 1,
+      titulo: 'O Hobbit',
+      autor: 'J.R.R. Tolkien',
+      isbn: '9780547928227',
+      anoPublicacao: 1937,
+      categoria: 'Fantasia',
+      disponivel: true,
+      descricao: 'A jornada épica de Bilbo Bolseiro na Terra Média.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/91b0C2YNSrL.jpg',
+    ),
+    Livro(
+      id: 2,
+      titulo: 'Harry Potter e a Pedra Filosofal',
+      autor: 'J.K. Rowling',
+      isbn: '9788532530663',
+      anoPublicacao: 1997,
+      categoria: 'Fantasia',
+      disponivel: true,
+      descricao: 'O início da saga do jovem bruxo em Hogwarts.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/81YOuOGFCJL.jpg',
+    ),
+    Livro(
+      id: 3,
+      titulo: 'As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa',
+      autor: 'C.S. Lewis',
+      isbn: '9788525427444',
+      anoPublicacao: 1950,
+      categoria: 'Fantasia',
+      disponivel: true,
+      descricao:
+          'Quatro crianças descobrem um mundo mágico por trás do guarda-roupa.',
+      imagemUrl:
+          'https://br.web.img3.acsta.net/medias/nmedia/18/90/59/44/20103781.jpg',
+    ),
+    Livro(
+      id: 4,
+      titulo: 'Fahrenheit 451',
+      autor: 'Ray Bradbury',
+      isbn: '9781451673319',
+      anoPublicacao: 1953,
+      categoria: 'Ficção Científica',
+      disponivel: true,
+      descricao:
+          'Uma sociedade distópica onde livros são proibidos e queimados.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/71OFqSRFDgL.jpg',
+    ),
+    Livro(
+      id: 5,
+      titulo: 'Fundação',
+      autor: 'Isaac Asimov',
+      isbn: '9788576572369',
+      anoPublicacao: 1951,
+      categoria: 'Ficção Científica',
+      disponivel: true,
+      descricao:
+          'A saga da Fundação para preservar o conhecimento da humanidade.',
+      imagemUrl:
+          'https://m.media-amazon.com/images/I/712vJIziMgL._UF1000,1000_QL80_.jpg',
+    ),
+    Livro(
+      id: 6,
+      titulo: 'O Conto da Aia',
+      autor: 'Margaret Atwood',
+      isbn: '9780385490818',
+      anoPublicacao: 1985,
+      categoria: 'Ficção Científica',
+      disponivel: true,
+      descricao:
+          'Distopia sobre um regime totalitário que controla as mulheres.',
+      imagemUrl:
+          'https://m.media-amazon.com/images/M/MV5BODc0ZWMxNWQtMThjOS00MjMzLTkwYjctNzhkMGRkNTNmYTNjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg',
+    ),
+    Livro(
+      id: 7,
+      titulo: 'Sapiens: Uma Breve História da Humanidade',
+      autor: 'Yuval Noah Harari',
+      isbn: '9780062316097',
+      anoPublicacao: 2011,
+      categoria: 'História e Cultura',
+      disponivel: true,
+      descricao:
+          'Uma viagem pela história da humanidade desde o surgimento do Homo sapiens.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/713jIoMO3UL.jpg',
+    ),
+    Livro(
+      id: 8,
+      titulo: 'Armas, Germes e Aço',
+      autor: 'Jared Diamond',
+      isbn: '9788535903770',
+      anoPublicacao: 1997,
+      categoria: 'História e Cultura',
+      disponivel: true,
+      descricao:
+          'Explicações sobre os fatores que moldaram as sociedades humanas.',
+      imagemUrl:
+          'https://m.media-amazon.com/images/I/41My9DHQuaL._UF1000,1000_QL80_.jpg',
+    ),
+    Livro(
+      id: 9,
+      titulo: 'Cem Anos de Solidão',
+      autor: 'Gabriel García Márquez',
+      isbn: '9780060883287',
+      anoPublicacao: 1967,
+      categoria: 'História e Cultura',
+      disponivel: true,
+      descricao: 'A história da família Buendía na cidade fictícia de Macondo.',
+      imagemUrl:
+          'https://m.media-amazon.com/images/I/816Yy5v+S5L._UF1000,1000_QL80_.jpg',
+    ),
+    Livro(
+      id: 10,
+      titulo: 'O Nome do Vento',
+      autor: 'Patrick Rothfuss',
+      isbn: '9788576575254',
+      anoPublicacao: 2007,
+      categoria: 'Fantasia',
+      disponivel: true,
+      descricao: 'A história do lendário mago Kvothe contada por ele mesmo.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/91dSMhdIzFL.jpg',
+    ),
+    Livro(
+      id: 11,
+      titulo: '2001: Uma Odisseia no Espaço',
+      autor: 'Arthur C. Clarke',
+      isbn: '9780553382563',
+      anoPublicacao: 1968,
+      categoria: 'Ficção Científica',
+      disponivel: true,
+      descricao: 'Um épico de exploração espacial e inteligência artificial.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/81ko3EaqpUL.jpg',
+    ),
+    Livro(
+      id: 12,
+      titulo: 'A História do Século XX',
+      autor: 'Eric Hobsbawm',
+      isbn: '9788571642760',
+      anoPublicacao: 1994,
+      categoria: 'História e Cultura',
+      disponivel: true,
+      descricao: 'Um panorama da história mundial durante o século XX.',
+      imagemUrl:
+          'https://images-na.ssl-images-amazon.com/images/I/91Mw+6XIkHL.jpg',
+    ),
+  ];
